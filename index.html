@@ -4,19 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mecânica R.C. | Oficina mecânica em Fernandópolis, SP</title>
-<meta name="description" content="Mecânica R.C., oficina mecânica em Fernandópolis, SP. Atendimento profissional e cuidado com o seu veículo. Solicite informações pelo WhatsApp.">
+<meta name="description" content="Mecânica R.C., oficina mecânica em Fernandópolis, SP. Suspensão, freios, troca de óleo e revisões para veículos nacionais e importados. Fale pelo WhatsApp.">
 <meta name="theme-color" content="#0e0f11">
+<meta property="og:title" content="Mecânica R.C. | Fernandópolis, SP">
+<meta property="og:description" content="Atendimento profissional e soluções automotivas para cuidar do seu veículo.">
+<meta property="og:image" content="assets/images/logo-rc.png">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Mecânica R.C.","telephone":"+55 17 99759-8787","image":"assets/images/sobre.jpg","address":{"@type":"PostalAddress","streetAddress":"Avenida da Saudade, 620","addressLocality":"Fernandópolis","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://www.instagram.com/oficina_mecanica.rc/"]}
+</script>
 </head>
 <body>
+
 <header class="header" id="topo">
-  <a href="#inicio" class="logo" aria-label="Mecânica R.C. - início"><span class="logo-mark">RC</span><span class="logo-text">Mecânica R.C.</span></a>
+  <a href="#inicio" class="logo" aria-label="Mecânica R.C. - início">
+    <img class="logo-img" src="assets/images/logo-rc.png" alt="" width="44" height="44">
+    <span class="logo-text">Mecânica R.C.</span>
+  </a>
   <nav class="nav" id="menu" aria-label="Principal">
-    <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#contato">Contato</a>
     <a href="#" class="btn btn-red js-wa nav-cta">Orçamento</a>
   </nav>
   <a href="#" class="btn btn-red js-wa header-cta">Orçamento</a>
@@ -24,100 +38,133 @@
 </header>
 
 <main>
-<section class="hero" id="inicio" data-img="assets/images/hero.jpg">
-  <div class="hero-mono" aria-hidden="true">RC</div>
-  <div class="wrap hero-in">
-    <p class="hero-loc">Fernandópolis, SP · Nacional e importado</p>
-    <h1>Seu veículo merece cuidado de verdade.</h1>
-    <p class="lead">Conte com atendimento profissional e soluções automotivas para cuidar do seu veículo.</p>
-    <div class="actions">
-      <a href="#" class="btn btn-red btn-lg js-wa">Solicitar orçamento</a>
-      <a href="#servicos" class="btn btn-ghost btn-lg">Conheça nossos serviços</a>
-    </div>
-  </div>
-</section>
 
-<section class="sec" id="sobre">
-  <div class="wrap split">
-    <div class="photo" data-img="assets/images/sobre.jpg" data-label="Foto da oficina"></div>
-    <div>
-      <h2>Uma oficina para quem quer resolver com clareza.</h2>
-      <!-- TEXTO INSTITUCIONAL EDITÁVEL: o proprietário deve revisar e ajustar. -->
-      <p>A Mecânica R.C. atende motoristas de Fernandópolis e região com serviços em geral para veículos nacionais e importados, foco em organização, cuidado com cada veículo e conversa direta com o cliente.</p>
-      <p>Aqui, o objetivo é que você entenda o que o seu veículo precisa e decida com segurança. Fale com a equipe pelo WhatsApp e conte o que está acontecendo.</p>
-      <a href="#" class="btn btn-ghost js-wa">Falar com a oficina</a>
+  <!-- INÍCIO -->
+  <section class="hero" id="inicio">
+    <div class="hero-mono" aria-hidden="true">RC</div>
+    <div class="wrap hero-in">
+      <p class="hero-loc">Fernandópolis, SP · Nacionais e importados</p>
+      <h1>Seu veículo merece cuidado de verdade.</h1>
+      <p class="lead">Conte com atendimento profissional e soluções automotivas para cuidar do seu veículo.</p>
+      <ul class="chips" aria-label="Serviços">
+        <li>Suspensão</li><li>Freios</li><li>Troca de óleo</li><li>Revisões</li>
+      </ul>
+      <div class="actions">
+        <a href="#" class="btn btn-red btn-lg js-wa">Solicitar orçamento</a>
+        <a href="#servicos" class="btn btn-ghost btn-lg">Conheça nossos serviços</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec alt" id="servicos">
-  <div class="wrap">
-    <h2>Serviços</h2>
-    <p class="sub">Mecânica em geral para o seu veículo. Fale com a oficina para tirar dúvidas sobre cada serviço.</p>
-    <div class="cards">
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v4a5 5 0 0 0 10 0V3M12 12v9M8 21h8"/></svg><h3>Suspensão</h3><p>Avaliação e reparo da suspensão para mais conforto e segurança na estrada.</p><a href="#" class="card-link js-wa" data-s="Suspensão">Perguntar sobre este serviço</a></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg><h3>Freios</h3><p>Cuidado com o sistema de freios para você rodar com tranquilidade.</p><a href="#" class="card-link js-wa" data-s="Freios">Perguntar sobre este serviço</a></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg><h3>Troca de óleo</h3><p>Troca de óleo para manter o motor do seu veículo bem cuidado.</p><a href="#" class="card-link js-wa" data-s="Troca de óleo">Perguntar sobre este serviço</a></article>
-      <article class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="2"/></svg><h3>Revisões</h3><p>Revisão mecânica do seu veículo para viajar e rodar tranquilo.</p><a href="#" class="card-link js-wa" data-s="Revisões">Perguntar sobre este serviço</a></article>
+  <!-- SOBRE (texto institucional: o proprietário pode ajustar) -->
+  <section class="sec" id="sobre">
+    <div class="wrap split">
+      <div class="photo" data-img="assets/images/sobre.jpg" data-label="Fachada da oficina" role="img" aria-label="Fachada da Mecânica R.C. com logo e portão pintados"></div>
+      <div>
+        <h2>Uma oficina para quem quer resolver com clareza.</h2>
+        <p>A Mecânica R.C. atende motoristas de Fernandópolis e região com mecânica em geral para veículos nacionais e importados, foco em organização, cuidado com cada veículo e conversa direta com o cliente.</p>
+        <p>Aqui, o objetivo é que você entenda o que o seu veículo precisa e decida com segurança. Fale com a equipe pelo WhatsApp e conte o que está acontecendo.</p>
+        <a href="#" class="btn btn-ghost js-wa">Falar com a oficina</a>
+      </div>
     </div>
-    <p class="note">Serviços em geral, para veículos nacionais e importados.</p>
-  </div>
-</section>
+  </section>
 
-<section class="sec" id="diferenciais">
-  <div class="wrap">
-    <h2>Como a gente trabalha</h2>
-    <div class="diffs">
-      <div><h3>Atendimento</h3><p>Conversa direta, sem complicação, do primeiro contato à entrega.</p></div>
-      <div><h3>Cuidado com o veículo</h3><p>Cada carro é tratado com atenção, como se fosse o nosso.</p></div>
-      <div><h3>Transparência</h3><p>Você recebe informações claras sobre o que será feito.</p></div>
-      <div><h3>Compromisso</h3><p>Respeito ao cliente e ao combinado em cada atendimento.</p></div>
+  <!-- SERVIÇOS (confirmados na logo e no Instagram da oficina) -->
+  <section class="sec alt" id="servicos">
+    <div class="wrap">
+      <h2>Serviços</h2>
+      <p class="sub">Mecânica em geral para o seu veículo. Fale com a oficina para tirar dúvidas sobre cada serviço.</p>
+      <div class="cards">
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v4a5 5 0 0 0 10 0V3M12 12v9M8 21h8"/></svg>
+          <h3>Suspensão</h3>
+          <p>Avaliação e reparo da suspensão para mais conforto e segurança na estrada.</p>
+          <a href="#" class="card-link js-wa" data-s="Suspensão">Perguntar sobre este serviço</a>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg>
+          <h3>Freios</h3>
+          <p>Cuidado com o sistema de freios para você rodar com tranquilidade.</p>
+          <a href="#" class="card-link js-wa" data-s="Freios">Perguntar sobre este serviço</a>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+          <h3>Troca de óleo</h3>
+          <p>Troca de óleo para manter o motor do seu veículo bem cuidado.</p>
+          <a href="#" class="card-link js-wa" data-s="Troca de óleo">Perguntar sobre este serviço</a>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+          <h3>Revisões</h3>
+          <p>Revisão mecânica do seu veículo para viajar e rodar tranquilo.</p>
+          <a href="#" class="card-link js-wa" data-s="Revisões">Perguntar sobre este serviço</a>
+        </article>
+      </div>
+      <p class="note">Serviços em geral, para veículos nacionais e importados.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec alt" id="galeria">
-  <div class="wrap">
-    <h2>Galeria</h2>
-    <p class="sub">Espaço para fotos reais da oficina, dos veículos atendidos e dos serviços.</p>
-    <div class="gallery">
-      <div class="photo g1" data-img="assets/images/galeria-1.jpg" data-label="Foto da oficina"></div>
-      <div class="photo" data-img="assets/images/galeria-2.jpg" data-label="Ambiente de trabalho"></div>
-      <div class="photo" data-img="assets/images/galeria-3.jpg" data-label="Veículo atendido"></div>
-      <div class="photo" data-img="assets/images/galeria-4.jpg" data-label="Serviço realizado"></div>
-      <div class="photo" data-img="assets/images/galeria-5.jpg" data-label="Equipe em ação"></div>
-      <div class="photo g6" data-img="assets/images/galeria-6.jpg" data-label="Detalhe do serviço"></div>
+  <!-- DIFERENCIAIS -->
+  <section class="sec" id="diferenciais">
+    <div class="wrap">
+      <h2>Como a gente trabalha</h2>
+      <div class="diffs">
+        <div><h3>Atendimento</h3><p>Conversa direta, sem complicação, do primeiro contato à entrega.</p></div>
+        <div><h3>Cuidado com o veículo</h3><p>Cada carro é tratado com atenção, como se fosse o nosso.</p></div>
+        <div><h3>Transparência</h3><p>Você recebe informações claras sobre o que será feito.</p></div>
+        <div><h3>Compromisso</h3><p>Respeito ao cliente e ao combinado em cada atendimento.</p></div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec contact" id="contato">
-  <div class="wrap split">
-    <div>
-      <h2>Precisando de atendimento para seu veículo?</h2>
-      <p>Entre em contato com a Mecânica R.C. e solicite informações sobre nossos serviços.</p>
-      <a href="#" class="btn btn-red btn-lg js-wa">Chamar no WhatsApp</a>
+  <!-- GALERIA (para adicionar fotos: copie um bloco .photo e troque data-img e aria-label) -->
+  <section class="sec alt" id="galeria">
+    <div class="wrap">
+      <h2>Na oficina</h2>
+      <p class="sub">Um registro do nosso trabalho. Veja mais no Instagram.</p>
+      <div class="gallery">
+        <div class="photo" data-img="assets/images/galeria-1.jpg" data-label="Serviço realizado" role="img" aria-label="Cabeçote de motor 1.0 aberto durante serviço na oficina"></div>
+        <a class="ig-tile" href="https://www.instagram.com/oficina_mecanica.rc/" target="_blank" rel="noopener">
+          <h3>Mais fotos e serviços</h3>
+          <p>Acompanhe o dia a dia da oficina no Instagram.</p>
+          <span class="card-link">@oficina_mecanica.rc</span>
+        </a>
+      </div>
     </div>
-    <ul class="info">
-      <li><span>WhatsApp</span><a href="#" class="js-wa">(17) 99759-8787</a></li>
-      <li><span>WhatsApp (segundo número)</span><a href="https://wa.me/5517996606219" target="_blank" rel="noopener">(17) 99660-6219</a></li>
-      <li><span>Instagram</span><a href="https://www.instagram.com/oficina_mecanica.rc/" target="_blank" rel="noopener">@oficina_mecanica.rc</a></li>
-      <li><span>Endereço</span><a href="https://www.google.com/maps/search/?api=1&query=Avenida+da+Saudade+620+Fernand%C3%B3polis+SP" target="_blank" rel="noopener">Avenida da Saudade, 620 — Fernandópolis, SP</a></li>
-    </ul>
-  </div>
-</section>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="sec contact" id="contato">
+    <div class="wrap split">
+      <div>
+        <h2>Precisando de atendimento para seu veículo?</h2>
+        <p>Entre em contato com a Mecânica R.C. e solicite informações sobre nossos serviços.</p>
+        <a href="#" class="btn btn-red btn-lg js-wa">Chamar no WhatsApp</a>
+      </div>
+      <ul class="info">
+        <li><span>WhatsApp</span><a href="#" class="js-wa">(17) 99759-8787</a></li>
+        <li><span>WhatsApp (segundo número)</span><a href="https://wa.me/5517996606219" target="_blank" rel="noopener">(17) 99660-6219</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/oficina_mecanica.rc/" target="_blank" rel="noopener">@oficina_mecanica.rc</a></li>
+        <li><span>Endereço</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+da+Saudade+620+Fernand%C3%B3polis+SP" target="_blank" rel="noopener">Avenida da Saudade, 620 — Fernandópolis, SP</a></li>
+      </ul>
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
   <div class="wrap foot">
     <strong>Mecânica R.C.</strong>
-    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></nav>
+    <nav aria-label="Rodapé">
+      <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a>
+    </nav>
     <p><a href="#" class="js-wa">(17) 99759-8787</a> · <a href="https://www.instagram.com/oficina_mecanica.rc/" target="_blank" rel="noopener">Instagram</a><br>Avenida da Saudade, 620 — Fernandópolis, SP</p>
     <small>© <span id="ano"></span> Mecânica R.C. Todos os direitos reservados.</small>
   </div>
 </footer>
 
 <a href="#" class="fab js-wa" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm4.6 12.3c-.2.5-1.1 1-1.6 1-.4.1-.9.1-1.5-.1a10 10 0 0 1-4.6-3.9c-.3-.5-1-1.5-1-2.8s.7-1.9 1-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.7 1.1 1.5 1.8a6 6 0 0 0 1.7 1c.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.7-.1 1.1z"/></svg></a>
+
 <script src="script.js"></script>
 </body>
 </html>
