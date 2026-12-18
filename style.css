@@ -39,14 +39,14 @@ h3{font-size:1.5rem;font-weight:700;text-transform:uppercase}
 .photo:not(.loaded)::after{content:attr(data-label);position:absolute;inset:auto 1rem 1rem;color:var(--mut);font-size:.85rem}
 .photo.loaded{background-image:var(--img)}
 .photo:not(#x){transition:transform .4s}.gallery .photo:hover{transform:scale(1.02)}
-#sobre .photo{aspect-ratio:4/3}.note{margin-top:1.5rem;color:var(--mut);border-left:3px solid var(--red);padding-left:1rem}
+#sobre .photo{aspect-ratio:1/1;max-width:520px}.logo-img{width:44px;height:44px;border-radius:50%;display:block}.note{margin-top:1.5rem;color:var(--mut);border-left:3px solid var(--red);padding-left:1rem}
 .cards{display:grid;gap:1rem}
 .card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:4px;padding:1.6rem;display:flex;flex-direction:column;gap:.7rem;transition:transform .25s,border-color .25s}
 .card:hover{transform:translateY(-4px);border-color:var(--red)}
 .card svg{width:34px;height:34px;fill:none;stroke:var(--red2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .card p{color:var(--mut);flex:1}.card-link{font-weight:700;color:var(--red2);text-decoration:none;min-height:44px;display:flex;align-items:center}.card-link:hover{text-decoration:underline}
 .diffs{display:grid;gap:0;margin-top:2rem}.diffs div{padding:1.5rem 0;border-top:1px solid var(--line)}.diffs p{color:var(--mut);margin-top:.5rem}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.gallery .photo{min-height:150px}.g1{grid-column:span 2;min-height:220px!important}
+.gallery{display:grid;gap:.8rem}.gallery .photo{aspect-ratio:4/3}.ig-tile{display:flex;flex-direction:column;justify-content:center;gap:.7rem;padding:1.8rem;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:6px;text-decoration:none;transition:transform .25s,border-color .25s}.ig-tile:hover{transform:translateY(-4px);border-color:var(--red)}.ig-tile p{color:var(--mut)}.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 2rem}.chips li{border:1px solid var(--line);background:rgba(29,32,36,.75);padding:.4rem .9rem;border-radius:999px;font-size:.9rem;font-weight:500}
 .contact{background:linear-gradient(160deg,#2a0f0e,#0e0f11 60%)}
 .info{list-style:none;padding:0;display:grid;gap:1.2rem}.info li{border-left:3px solid var(--red);padding-left:1rem}
 .info span{display:block;color:var(--mut);font-size:.85rem}.info a{font-weight:700;font-size:1.15rem;text-decoration:none}.info a:hover{color:var(--red2)}
@@ -56,6 +56,6 @@ h3{font-size:1.5rem;font-weight:700;text-transform:uppercase}
 .fab{position:fixed;right:1rem;bottom:1rem;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.45);transition:transform .2s}
 .fab:hover{transform:scale(1.08)}.fab svg{width:30px;height:30px;fill:#fff}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
-@media(min-width:760px){.actions{flex-direction:row;max-width:none}.split{grid-template-columns:1fr 1fr}.cards{grid-template-columns:repeat(2,1fr)}.diffs{grid-template-columns:repeat(4,1fr);gap:2rem}.diffs div{border-top:3px solid var(--red)}.gallery{grid-template-columns:repeat(3,1fr)}.g1{grid-column:span 2;grid-row:span 2}.g6{grid-column:span 2}.gallery .photo{min-height:200px}}
+@media(min-width:760px){.actions{flex-direction:row;max-width:none}.split{grid-template-columns:1fr 1fr}.cards{grid-template-columns:repeat(2,1fr)}.diffs{grid-template-columns:repeat(4,1fr);gap:2rem}.diffs div{border-top:3px solid var(--red)}.gallery{grid-template-columns:2fr 1fr}}
 @media(min-width:960px){.burger{display:none}.nav{position:static;flex-direction:row;align-items:center;gap:1.6rem;padding:0;border:0;transform:none;visibility:visible;background:none;margin-left:auto}.nav a:not(.btn){padding:0;border:0;font-size:.95rem}.nav-cta{display:none}.header-cta{display:inline-flex;min-height:42px}.cards{grid-template-columns:repeat(4,1fr)}.foot{grid-template-columns:1fr 1fr 1fr;align-items:start}.foot small{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
